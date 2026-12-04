@@ -1,8 +1,8 @@
 # omelette-recipe
 
-![bounty](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93.svg)
-![rank](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/prastyairawan12-ux/omelette-recipe/rank.svg)
-![reward](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/prastyairawan12-ux/omelette-recipe/reward.svg)
+[![Bounty](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![Rank](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/prastyairawan12-ux/omelette-recipe/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![Reward](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/prastyairawan12-ux/omelette-recipe/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
 
 One complete omelette recipe: exact amounts, step-by-step cooking with times and heat, two variations and three tips for a fluffy, golden omelette.
 
